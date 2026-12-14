@@ -1,6 +1,6 @@
 {
   "user": "BackStacked",
-  "owners": ["BackStacked", "SwapzyCC", "Grabzy-CC"],
+  "owners": ["BackStacked", "SwapzyCC", "Grabzy-CC", "mgpl-diagnostics"],
   "style": {
     "sans": "Space Grotesk",
     "mono": "Space Mono",
@@ -13,7 +13,8 @@
     "ventures": [
       { "name": "Swapzy", "status": "live", "tone": "live" },
       { "name": "ShopNeko", "status": "pre-launch", "tone": "soon" },
-      { "name": "Grabzy", "status": "building", "tone": "building" }
+      { "name": "Grabzy", "status": "building", "tone": "building" },
+      { "name": "MGPL", "status": "building", "tone": "building" }
     ],
     "chains": [
       { "name": "Ethereum", "icon": "ethereum" },

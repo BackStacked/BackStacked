@@ -2,11 +2,11 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BackStacked/BackStacked/output/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/BackStacked/BackStacked/output/banner-light.svg" width="100%" alt="Himanshu Singh, co-founder of ShopNeko, backend and web3 engineer in Raipur, India. Building Swapzy (live), ShopNeko (pre-launch) and Grabzy (in development) on Ethereum, BNB Chain, Polygon, Solana, Litecoin and Bitcoin.">
+  <img src="https://raw.githubusercontent.com/BackStacked/BackStacked/output/banner-light.svg" width="100%" alt="Himanshu Singh, co-founder of ShopNeko, backend and web3 engineer in Raipur, India. Building Swapzy (live), ShopNeko (pre-launch), Grabzy and MGPL Diagnostics (in development) on Ethereum, BNB Chain, Polygon, Solana, Litecoin and Bitcoin.">
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/himanshu-singh-064908385/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/backstacked/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:backstackeddev@gmail.com">backstackeddev@gmail.com</a>
   &nbsp;·&nbsp;
@@ -41,7 +41,10 @@ I'm the technical co-founder of [ShopNeko](https://shopneko.in), where I build a
 A single store for products from Shark Tank India brands. I build and run all of it: the Next.js storefront and admin panel, a Fastify + GraphQL backend on PostgreSQL, Redis and Elasticsearch, payments and payouts through RazorpayX, shipping through Shiprocket, and deployment. My co-founder handles funding and the business side.
 
 **[Swapzy](https://swapzy.cc)** · founder, sole engineer · live<br>
-A custodial crypto wallet inside Discord. People hold, tip, swap and withdraw USDT, USDC and native coins on Ethereum, BNB Chain, Polygon, Solana, Litecoin and Bitcoin without leaving the chat. I built and run every part of it: the bot, the wallet backend, deposit watchers for each chain, cross-chain swaps and the website.
+A custodial crypto wallet inside Discord and Telegram, running in 65 Discord servers, with $34K+ moved so far. People hold, tip, swap and withdraw USDT, USDC and native coins on Ethereum, BNB Chain, Polygon, Solana, Litecoin and Bitcoin without leaving the chat. I built and run every part of it: the bot, the wallet backend, deposit watchers for each chain, cross-chain swaps and the website.
+
+**[MGPL Diagnostics](https://github.com/mgpl-diagnostics)** · family business · in development<br>
+Open, modular software for Maa Gayatri Path Lab, my family's pathology lab in Arang, Raipur: patients, samples, reports, billing and the books, as small typed packages behind one GraphQL endpoint on Fastify. It runs on MongoDB or PostgreSQL behind one contract, with replicas behind PgBouncer and BullMQ workers on Redis. It has its own double-entry ledger and GST engine, where money is integer paise and the books always balance, plus A4 lab reports and invoices rendered as PDF in pure Node.js. 18 public repos.
 
 **Grabzy** · in development<br>
 A real-time delivery network. A Rust relay (axum, tokio) holds a WebSocket open to every connected browser and extension and fans each event out to all of them at once. Behind it, a Fastify + GraphQL backend runs accounts, crypto deposits and billing, with slow work pushed to BullMQ workers.
